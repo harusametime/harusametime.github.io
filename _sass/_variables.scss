@@ -50,17 +50,18 @@ $type-size-8                : 0.625em;  // ~10px
 $gray                       : #7a8288;
 $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
-$lighter-gray               : mix(#fff, $gray, 90%);
+$light-gray                 : #B8D3F5;
+$lighter-gray               : #EEF5FF;
 
-$body-color                 : #fff;
-$background-color           : #fff;
-$code-background-color      : #fafafa;
+$body-color                 : #FAFCFF;
+$background-color           : #FAFCFF;
+$code-background-color      : #EEF5FF;
 $code-background-color-dark : $light-gray;
-$text-color                 : $dark-gray;
-$border-color               : $lighter-gray;
+$text-color                 : #4D5D76;
+$border-color               : #D9E7F8;
 
-$primary-color              : #7a8288;
+$primary-color              : #6E99D4;
+$accent-color               : #82AEE8;
 $success-color              : #62c462;
 $warning-color              : #f89406;
 $danger-color               : #ee5f5b;
@@ -90,11 +91,11 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : $info-color;
+$link-color                 : #3F6FB5;
 $link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%);
+$link-color-visited         : #5B6EA8;
+$masthead-link-color        : $link-color;
+$masthead-link-color-hover  : mix(#000, $link-color, 25%);
 
 
 /*

@@ -12,6 +12,9 @@
 
   @include clearfix();
   margin-bottom: 1em;
+  padding: 1em;
+  background-color: $lighter-gray;
+  border-radius: $border-radius;
 
   @include breakpoint($large) {
     @include span(2 of 12);
