@@ -19,12 +19,35 @@ Education
 Work Experience
 ------
 * Technical Sales, IBM Japan (August 2025 - )
-* Solution Engineer, DataStax Japan (July 2024 - July 2025, acquired by IBM) 
+  * Technical support for generative AI solutions with watsonx.ai and unstructured data platforms with watsonx.data
+* Solution Engineer, DataStax Japan (July 2024 - July 2025, acquired by IBM)
+  * Proposed generative AI solutions such as RAG with LangChain on top of Astra DB
 * Machine Learning Solutions Architect  (April 2018 - October 2019), Manager of Machine Learning Solutions Architect (November 2019 - July 2024), Amazon Web Services Japan
-* Assistant Professor, Dept. of Multimedia Engineering, Graduate School of Information Science and Technologies, Osaka University (June 2009 - March, 2018) 
-* Visiting Researcher, University of Freiburg, Germany (April 2014 - March 2015)  
-* Visiting Scholar, International Institute for Applied Systems Analysis, Austria (July - October, 2010)  
-* Researcher, Systems Development Laboratory, Hitachi, Ltd. (April 2007 - May 2009) 
+  * Technical support for machine learning platforms, recommendation, time series forecasting, and generative AI systems (Amazon SageMaker, Amazon Personalize, Amazon Forecast, Amazon Bedrock)
+* Assistant Professor, Dept. of Multimedia Engineering, Graduate School of Information Science and Technologies, Osaka University (June 2009 - March, 2018)
+  * Research on machine learning for time series forecasting, anomaly detection, natural language processing, and computer vision; deep learning since 2015
+* Visiting Researcher, University of Freiburg, Germany (April 2014 - March 2015)
+* Visiting Scholar, International Institute for Applied Systems Analysis, Austria (July - October, 2010)
+* Researcher, Systems Development Laboratory, Hitachi, Ltd. (April 2007 - May 2009)
+
+Certifications and Badges
+------
+* [Claude Certified Associate - Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-associate-foundations), Anthropic (December 2026)
+* [2026 IBMer watsonx Challenge](https://www.credly.com/org/ibm/badge/2026-ibmer-watsonx-challenge), IBM (July 2026)
+* [Confluent Sales Foundation](https://www.credly.com/org/ibm/badge/confluent-sales-foundation), IBM (June 2026)
+* All badges: [Credly profile](https://www.credly.com/users/masaki-samejima)
+
+Skills
+------
+* Generative AI: RAG, LangChain, watsonx.ai, Amazon Bedrock
+* Data platforms: watsonx.data, Astra DB
+* Machine learning: Amazon SageMaker, Amazon Personalize, Amazon Forecast, time series forecasting, anomaly detection, deep learning
+
+See also
+------
+* [Publications](/publications/)
+* [Talks](/talks/)
+* [Lectures](/lecture/)
 
 <!-- 
 Teaching Experience
