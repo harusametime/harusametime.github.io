@@ -30,8 +30,9 @@ Work Experience
 * Visiting Scholar, International Institute for Applied Systems Analysis, Austria (July - October, 2010)
 * Researcher, Systems Development Laboratory, Hitachi, Ltd. (April 2007 - May 2009)
 
-[Certifications and Badges](https://www.credly.com/users/masaki-samejima)
+Certifications and Badges
 ------
+* [View my certifications and badges on Credly](https://www.credly.com/users/masaki-samejima)
 
 Skills
 ------
