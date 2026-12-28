@@ -12,6 +12,7 @@ redirect_from:
 
 Education
 ------
+* Global MBA, Alliance Manchester Business School, The University of Manchester (October 2025 - expected 2027)
 * Ph. D. of Information Science from Osaka University in September 2008
 * Master of Information Science from Osaka University in March 2007
 * Bachelor of Engineering from Osaka University in March 2005
