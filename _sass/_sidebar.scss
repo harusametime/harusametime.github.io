@@ -13,7 +13,7 @@
   @include clearfix();
   margin-bottom: 1em;
   padding: 1em;
-  background-color: $lighter-gray;
+  background-color: $background-color;
   border-radius: $border-radius;
 
   @include breakpoint($large) {
