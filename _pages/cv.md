@@ -30,12 +30,8 @@ Work Experience
 * Visiting Scholar, International Institute for Applied Systems Analysis, Austria (July - October, 2010)
 * Researcher, Systems Development Laboratory, Hitachi, Ltd. (April 2007 - May 2009)
 
-Certifications and Badges
+[Certifications and Badges](https://www.credly.com/users/masaki-samejima)
 ------
-* [Claude Certified Associate - Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-associate-foundations), Anthropic (December 2026)
-* [2026 IBMer watsonx Challenge](https://www.credly.com/org/ibm/badge/2026-ibmer-watsonx-challenge), IBM (July 2026)
-* [Confluent Sales Foundation](https://www.credly.com/org/ibm/badge/confluent-sales-foundation), IBM (June 2026)
-* All badges: [Credly profile](https://www.credly.com/users/masaki-samejima)
 
 Skills
 ------
